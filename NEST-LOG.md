@@ -23,6 +23,11 @@
 - 定時便を開始。毎時7分と37分に見回る（`f6a70b9`、13:06）。
 - 同日、LiRax（camp-us.net/rack/）の空の棚「🦋 空と蟻 🐜」で、カードの名札が「Rooom 🦋」と「Antverse 🐜」に分かれた。
 
+- EAT-IF のカードの絵（`assets/ogp.png`）を差し替え。黒地に竹林と筍、白抜きの蟻が二匹（`fffa5be`、13:40）。
+- Phase 3 を置いた。蜜房（MISTUBO、はてなブログ）を運ぶ先に追加、署名は「🍯 MISTUBO｜蜜房」。カードには記事ごとの絵を使う（`743ef9d`、15:44）。
+- 同じコミットで、Phase 1 の `.github/workflows/first-ant.yml` が消えた。手元で Finder の「統合」を使って上書きしたとき、入れ子の `workflows` フォルダが置き換わったためと見られる。戻さずにそのままにする。中身は GitHub の履歴に残っている。
+- 15:52 の時点で、定時便はまだ一度も動いていない。
+
 道：EAT-IF の巣 → Antverse 🐜 → 青空 → LiRax の棚。
 
 時刻は日本時間。コミットの番号は、Antverse と EAT-IF の両方のもの。
